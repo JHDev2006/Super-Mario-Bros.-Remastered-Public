@@ -114,6 +114,7 @@ func edit_level() -> void:
 	NewLevelBuilder.load_level(LevelEditor.level_file)
 
 func play_level() -> void:
+	RecompAchievements.own_level_played()
 	Global.current_game_mode = Global.GameMode.CUSTOM_LEVEL
 	LevelEditor.load_play = true
 	$CharacterSelect.open()

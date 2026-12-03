@@ -60,6 +60,7 @@ func tally_time() -> void:
 	pass
 
 func player_win_race() -> void:
+	RecompAchievements.boo_race_won()
 	SpeedrunHandler.run_finished()
 	run_best_time_check()
 	TimedBooBlock.can_tick = false

@@ -40,6 +40,7 @@ func open_menu() -> void:
 func save_results() -> void:
 	var index := 0
 	ChallengeModeHandler.red_coins_collected[Global.world_num - 1][Global.level_num - 1] =  int(ChallengeModeHandler.red_coins_collected[Global.world_num - 1][Global.level_num - 1]) | ChallengeModeHandler.current_run_red_coins_collected
+	RecompAchievements.challenge_saved(int(ChallengeModeHandler.red_coins_collected[Global.world_num - 1][Global.level_num - 1]))
 	if Global.score >= ChallengeModeHandler.top_challenge_scores[Global.world_num - 1][Global.level_num - 1]:
 		ChallengeModeHandler.top_challenge_scores[Global.world_num - 1][Global.level_num - 1] = Global.score
 	ChallengeModeHandler.new().check_for_achievement()

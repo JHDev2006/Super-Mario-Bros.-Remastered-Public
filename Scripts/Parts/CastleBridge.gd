@@ -41,6 +41,7 @@ func destroy_bridge(player: Player) -> void:
 			"SMBLL": Global.unlock_achievement(Global.AchievementID.SMBLL_CLEAR)
 			"SMBS": Global.unlock_achievement(Global.AchievementID.SMBS_CLEAR)
 			"SMBANN": Global.unlock_achievement(Global.AchievementID.SMBANN_CLEAR)
+	RecompAchievements.castle_cleared(player, end_timer)
 	
 	bowser_present = get_tree().get_first_node_in_group("Bowser") != null
 	player.velocity = Vector2.ZERO

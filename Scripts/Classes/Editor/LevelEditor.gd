@@ -360,6 +360,7 @@ func play_level() -> void:
 	%Camera.enabled = false
 	menu_open = false
 	current_state = EditorState.PLAYTESTING
+	RecompAchievements.editor_playtest()
 	AutosaveHandler.last_section_time = $AutoSaveHandler/AutoSaveTimer.time_left
 	
 	clear_trail()
