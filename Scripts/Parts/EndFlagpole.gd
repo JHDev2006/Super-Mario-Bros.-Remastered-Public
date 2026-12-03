@@ -68,6 +68,7 @@ func _physics_process(_delta: float) -> void:
 
 func give_points(player: Player) -> void:
 	var value = clamp(int(lerp(0, 4, (player.global_position.y / -144))), 0, 4)
+	RecompAchievements.flagpole_reached(value)
 	var nearest_value = FLAG_POINTS[value]
 	if Settings.file.difficulty.flagpole_lives:
 		nearest_value = FLAG_POINTS_MODERN[value]

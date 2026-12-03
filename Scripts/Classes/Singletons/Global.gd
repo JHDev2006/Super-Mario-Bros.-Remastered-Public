@@ -111,6 +111,7 @@ var coins := 0:
 	set(value):
 		coins = value
 		if coins >= 100:#
+			RecompAchievements.hundred_coins()
 			if Settings.file.difficulty.inf_lives == 0 and (current_game_mode != GameMode.CHALLENGE and current_campaign != "SMBANN"):
 				lives += floor(coins / 100.0)
 				AudioManager.play_sfx("1_up", get_viewport().get_camera_2d().get_screen_center_position())

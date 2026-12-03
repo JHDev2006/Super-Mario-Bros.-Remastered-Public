@@ -100,7 +100,10 @@ func kick(hit_player: Player) -> void:
 	if can_air_kick:
 		$ScoreNoteSpawner.spawn_note(8000)
 	else:
-		award_score(get_kick_award(hit_player))
+		var kick_award := get_kick_award(hit_player)
+		if kick_award >= 10:
+			RecompAchievements.stomp_chain_1up()
+		award_score(kick_award)
 	AudioManager.play_sfx("kick", global_position)
 	
 	# Limit the number of times you can kick the same shell.
@@ -147,6 +150,8 @@ func handle_block_collision() -> void:
 			i.shell_block_hit.emit(self)
 
 func add_combo() -> void:
+	if combo + 3 >= 10:
+		RecompAchievements.shell_chain_1up()
 	award_score(combo + 3)
 	if combo < 7:
 		combo += 1

@@ -96,6 +96,7 @@ func _exit_tree() -> void:
 	is_transitioning = false
 
 func show_fireworks(amount := 0) -> void:
+	RecompAchievements.fireworks_shown(amount)
 	for i in amount:
 		spawn_firework()
 		await get_tree().create_timer(0.5, false).timeout

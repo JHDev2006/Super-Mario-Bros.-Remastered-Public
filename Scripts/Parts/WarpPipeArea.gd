@@ -36,6 +36,7 @@ func run_player_check(player: Player) -> void:
 		Global.reset_values()
 		Level.first_load = true
 		has_warped = true
+		RecompAchievements.warp_used()
 		player.enter_pipe(self, 
 		Global.current_game_mode != Global.GameMode.MARATHON_PRACTICE and Global.current_campaign != "SMBANN",
 		Global.in_custom_campaign() or (Global.current_game_mode == Global.GameMode.CUSTOM_LEVEL) or (Global.current_game_mode == Global.GameMode.LEVEL_EDITOR))
