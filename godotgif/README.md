@@ -102,7 +102,7 @@ The `GifManager` class should also now be available for access within GDScript.
 
 ### Setup
 
-Ensure **SCons** is setup. Refer to [Introduction to the buildsystem](https://docs.godotengine.org/en/stable/contributing/development/compiling/introduction_to_the_buildsystem.html)
+Ensure **SCons** is setup. Refer to [Introduction to the buildsystem](https://docs.godotengine.org/en/stable/engine_details/development/compiling/introduction_to_the_buildsystem.html)
 
 * If using a different version of Godot, be sure to dump the bindings e.g. 
     ```sh
@@ -125,7 +125,7 @@ The following environment variables are required:
 1. `GODOT_EXECUTABLE` - The executable name of the Godot installation
 
 ### More Details
-Refer to [GDExtension C++ example](https://docs.godotengine.org/en/stable/tutorials/scripting/gdextension/gdextension_cpp_example.html)
+Refer to [GDExtension C++ example](https://docs.godotengine.org/en/stable/tutorials/scripting/cpp/gdextension_cpp_example.html)
 
 
 ## License
